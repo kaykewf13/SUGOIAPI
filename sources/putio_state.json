@@ -14149,7 +14149,12 @@
       "title": "[SubsPlease] Dragon Ball Super - Beerus - 09 (720p) [88FFEF1D].mkv",
       "status": "error",
       "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
+    },
+    "f212affaa9c9db5b729d039ba3f5bd4bd1229c0c": {
+      "title": "[SubsPlease] Tensei Shitara Ken Deshita S2 - 11 (720p) [E109857D].mkv",
+      "status": "error",
+      "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
     }
   },
-  "last_run": "2026-12-09T03:37:13.763150+00:00"
+  "last_run": "2026-12-09T20:24:59.050428+00:00"
 }
