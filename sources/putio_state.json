@@ -14154,7 +14154,12 @@
       "title": "[SubsPlease] Tensei Shitara Ken Deshita S2 - 11 (720p) [E109857D].mkv",
       "status": "error",
       "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
+    },
+    "1fae69965db77c2d958de72c8876337b23732ef1": {
+      "title": "[SubsPlease] Black Clover - 181 (720p) [80E784DE].mkv",
+      "status": "error",
+      "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
     }
   },
-  "last_run": "2026-12-12T14:24:08.088074+00:00"
+  "last_run": "2026-12-13T05:56:05.359963+00:00"
 }
