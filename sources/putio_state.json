@@ -14179,7 +14179,12 @@
       "title": "[SubsPlease] Dragon Ball Super - Beerus - 11 (720p) [1D88B04C].mkv",
       "status": "error",
       "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
+    },
+    "5b69ea03de627cf4d4f7bf4c9061fa5f9abe2a24": {
+      "title": "[SubsPlease] Dragon Ball Super - Beerus - 11v2 (720p) [44B51EA4].mkv",
+      "status": "error",
+      "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
     }
   },
-  "last_run": "2026-12-21T14:47:15.609375+00:00"
+  "last_run": "2026-12-21T22:30:33.898805+00:00"
 }
