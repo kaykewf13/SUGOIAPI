@@ -14194,7 +14194,12 @@
       "title": "[SubsPlease] Black Clover - 183 (720p) [CD2D7852].mkv",
       "status": "error",
       "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
+    },
+    "6b6ded899f1a26bad5d2763f16fee07133bf56a9": {
+      "title": "[SubsPlease] Dragon Ball Super - Beerus - 12 (720p) [3AEEEB69].mkv",
+      "status": "error",
+      "error": "402 Client Error: PAYMENT REQUIRED for url: https://api.put.io/v2/transfers/add"
     }
   },
-  "last_run": "2026-12-27T12:58:11.123897+00:00"
+  "last_run": "2026-12-27T19:34:25.845504+00:00"
 }
